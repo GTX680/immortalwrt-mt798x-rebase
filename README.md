@@ -1,7 +1,7 @@
 # ImmortalWrt - MT798x
 
 ```
-This repository is worked on ImmortalWrt with MTK OpenWrt Feeds patches imported.
+This repository is worked on ImmortalWrt with MTK OpenWrt Feeds patches imported
 ```
 
 ## Commit Cutoff Revisions
